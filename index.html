@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dede Firmansyah Portfolio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="hero">
+    <div>
+      <span class="label">Portfolio</span>
+      <h1>Dede Firmansyah</h1>
+      <p class="role">Software Engineer | .NET Core | Backend &amp; API Developer</p>
+      <p class="lead">8+ years building .NET backend services, APIs and enterprise systems for banking, finance and transportation. Based in Bekasi, Indonesia. Currently at PT Bluebird Group.</p>
+      <div class="links">
+        <a class="btn primary" href="#contact">Get in touch</a>
+        <a class="btn" href="https://github.com/defirmansyh" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://linkedin.com/in/dedefirmansyah" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="panel" aria-label="Profile summary as an API response">
+      <div class="bar"><span class="ok">200 OK</span><span>GET /engineers/dede-firmansyah</span></div>
+<pre>{
+  <span class="k">"experienceYears"</span>: <span class="n">8</span>,
+  <span class="k">"currentRole"</span>: <span class="s">".NET Engineer"</span>,
+  <span class="k">"company"</span>: <span class="s">"PT Bluebird Group"</span>,
+  <span class="k">"protocols"</span>: [<span class="s">"REST"</span>, <span class="s">"gRPC"</span>],
+  <span class="k">"stack"</span>: [<span class="s">"C#"</span>, <span class="s">".NET Core"</span>,
+            <span class="s">"SQL Server"</span>, <span class="s">"MySQL"</span>, <span class="s">"Redis"</span>],
+  <span class="k">"messaging"</span>: [<span class="s">"RabbitMQ"</span>, <span class="s">"Google Pub/Sub"</span>],
+  <span class="k">"quality"</span>: <span class="s">"SonarQube gates"</span>,
+  <span class="k">"sectors"</span>: [<span class="s">"banking"</span>, <span class="s">"finance"</span>,
+              <span class="s">"transportation"</span>],
+  <span class="k">"languages"</span>: [<span class="s">"id"</span>, <span class="s">"en"</span>]
+}</pre>
+    </div>
+  </header>
+
+  <section id="about">
+    <span class="label">About</span>
+    <div>
+      <p style="margin:0 0 14px">I work across .NET Core, C#, RESTful APIs, gRPC and SQL Server, with hands-on experience in system integration, microservices, K2 Five workflow automation, data migration and database performance tuning.</p>
+      <p style="margin:0">I build production-ready services backed by unit testing, clean architecture and SonarQube quality standards. I have led a small team and worked with product managers and cross-functional engineers to define API contracts and process flows.</p>
+    </div>
+  </section>
+
+  <section id="experience">
+    <span class="label">Experience</span>
+    <div>
+      <article class="job">
+        <h3>.NET Engineer</h3>
+        <div class="meta"><span>PT Bluebird Group</span><span class="when">Sep 2023 to present</span></div>
+        <ul>
+          <li>Design and develop RESTful and gRPC APIs for the BBONE Golden Operation and BBONE Golden Stock Management systems, defining API contracts and process flows with product managers and team leads.</li>
+          <li>Built and deployed the Finance Subscription system from scratch on .NET Core, following Bluebird enterprise architecture standards (Oct to Dec 2023).</li>
+          <li>Write unit tests and refactor backend services to meet SonarQube quality, security and performance gates.</li>
+          <li>Optimize backend workflows and database queries for fault tolerance, high throughput and reliable real-time transaction processing.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <h3>.NET Developer / Consultant</h3>
+        <div class="meta"><span>PT Indocyber Global Teknologi (Team Lead on the PLN project)</span><span class="when">Apr 2018 to Sep 2023</span></div>
+
+        <div class="sub">
+          <h4>PLN, PMO Application Maintenance <span class="when">Jan 2022 to Sep 2023</span></h4>
+          <ul><li>Led a small team that maintained and monitored the PMO application, assessed change requests, fixed bugs and resolved application and server support issues.</li></ul>
+        </div>
+        <div class="sub">
+          <h4>WOM Finance, New Core System &amp; Integrations <span class="when">2018 to 2020</span></h4>
+          <ul>
+            <li>Built a bulk NIK validation service integrated with the Dukcapil civil registry database for automated identity verification.</li>
+            <li>Developed a payment pipeline that integrates Maybank QRIS into the New Core System.</li>
+            <li>Re-engineered the SSWB framework on .NET Core and set up Azure TFS for team repository and deployment management.</li>
+            <li>Migrated data from the legacy system to the New Core System and built core reports with .NET WebForms, RDLC, SSRS and SQL Server.</li>
+          </ul>
+        </div>
+        <div class="sub">
+          <h4>Esta Core System &amp; KIOSK, MUFG Bank <span class="when">Nov 2020 to Nov 2021</span></h4>
+          <ul><li>Designed and implemented K2 Five workflows, SmartObjects and REST APIs that talk to WSO2 middleware, and tuned End-of-Day SQL job execution times.</li></ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="projects">
+    <span class="label">Key projects</span>
+    <div class="projects">
+      <article class="proj">
+        <h3>BBONE Operation &amp; Stock Management</h3>
+        <p class="org">Bluebird Group, 2023 to present</p>
+        <p>High-availability microservices for core operations and stock management, with unit testing enforced through SonarQube quality gates.</p>
+        <ul class="tags"><li>.NET Core</li><li>gRPC</li><li>REST</li><li>MySQL</li><li>Redis</li><li>RabbitMQ</li><li>Google Pub/Sub</li><li>GCP</li><li>ELK</li><li>SonarQube</li></ul>
+      </article>
+      <article class="proj">
+        <h3>Dukcapil Bulk Integration &amp; Maybank QRIS</h3>
+        <p class="org">WOM Finance, 2019 to 2020</p>
+        <p>A bulk identity-verification pipeline and real-time QRIS payment middleware, both integrated into the core system.</p>
+        <ul class="tags"><li>.NET Core</li><li>Python</li><li>SQL Server</li><li>Bulk data processing</li></ul>
+      </article>
+      <article class="proj">
+        <h3>Esta Core System &amp; KIOSK</h3>
+        <p class="org">Esta / MUFG Bank, 2020 to 2021</p>
+        <p>Workflow automation and service integration for enterprise operations, including tuning of End-of-Day SQL processing.</p>
+        <ul class="tags"><li>K2 Five</li><li>SmartObjects</li><li>WSO2</li><li>SQL Server</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <span class="label">Skills</span>
+    <div class="skills">
+      <div><h3>Backend</h3><ul class="tags"><li>C#</li><li>.NET Core</li><li>.NET Framework</li><li>ASP.NET</li><li>RESTful APIs</li><li>gRPC</li><li>Microservices</li><li>Clean Architecture</li><li>K2 Five</li><li>Python</li></ul></div>
+      <div><h3>Frontend</h3><ul class="tags"><li>Angular</li><li>TypeScript</li><li>JavaScript</li><li>jQuery</li><li>Bootstrap</li><li>HTML5</li><li>CSS3</li></ul></div>
+      <div><h3>Databases</h3><ul class="tags"><li>SQL Server</li><li>Oracle Database</li><li>MySQL</li><li>Redis</li><li>SSIS</li><li>Database design</li><li>Query tuning</li></ul></div>
+      <div><h3>Tools &amp; DevOps</h3><ul class="tags"><li>Git</li><li>Azure TFS</li><li>Jenkins</li><li>ArgoCD</li><li>SonarQube</li><li>RabbitMQ</li><li>Google Pub/Sub</li><li>Tile38</li><li>Kibana (ELK)</li><li>Google Cloud Platform</li><li>Postman</li><li>Jira</li><li>ClickUp</li></ul></div>
+      <div><h3>Practices</h3><ul class="tags"><li>Unit testing</li><li>API design &amp; documentation</li><li>Agile / Scrum</li><li>Code review</li></ul></div>
+    </div>
+  </section>
+
+  <section id="education">
+    <span class="label">Education</span>
+    <div>
+      <div class="edu">
+        <div><strong>Bina Nusantara University, Bachelor of Computer Science (S1)</strong><span>2022 to 2024 · GPA 3.88 / 4.00</span></div>
+        <div><strong>Gunadarma University, Associate Degree in Computer Engineering (D3)</strong><span>2014 to 2017 · GPA 3.51 / 4.00</span></div>
+        <div><strong>SMKN 4 Jakarta, Electrical Engineering</strong><span>2011 to 2014</span></div>
+      </div>
+      <div class="certs">
+        <h3>Certifications &amp; training</h3>
+        <ul>
+          <li>K2 Five: Core, K2</li>
+          <li>Build an App with ASP.NET Core and Angular from Scratch, Udemy</li>
+          <li>Learn Parallel Programming with C# and .NET, Udemy</li>
+          <li>Design Patterns in C# and .NET, Udemy</li>
+          <li>The Complete Angular Course: Beginner to Advanced, Udemy</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="border-bottom:0">
+    <span class="label">Contact</span>
+    <div class="contact">
+      <h2>Let's talk about your next backend project.</h2>
+      <div class="copyrow">
+        <code id="email">firmansyahdede4@gmail.com</code>
+        <button class="btn" id="copy" type="button">Copy email</button>
+      </div>
+      <div class="links">
+        <a class="btn" href="https://github.com/defirmansyh" target="_blank" rel="noopener">github.com/defirmansyh</a>
+        <a class="btn" href="https://linkedin.com/in/dedefirmansyah" target="_blank" rel="noopener">linkedin.com/in/dedefirmansyah</a>
+      </div>
+      <p class="label" style="text-transform:none;letter-spacing:0;font-size:13px">Bekasi, Jawa Barat, Indonesia · Indonesian (native), English (professional working proficiency)</p>
+    </div>
+  </section>
+
+  <footer>© Dede Firmansyah</footer>
+</div>
+
+<script>
+(function(){
+  var btn=document.getElementById('copy'), el=document.getElementById('email');
+  btn.addEventListener('click',function(){
+    var done=function(){btn.textContent='Copied';setTimeout(function(){btn.textContent='Copy email'},1800)};
+    var fallback=function(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);btn.textContent='Press Ctrl+C'};
+    try{navigator.clipboard.writeText(el.textContent).then(done,fallback)}catch(e){fallback()}
+  });
+})();
+</script>
+
+</body>
+</html>
